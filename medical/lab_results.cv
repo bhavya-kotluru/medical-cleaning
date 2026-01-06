@@ -1,0 +1,5 @@
+patient_id,glucose,unit
+1,180,mg/dL
+2,,mg/dL
+3,5.5,mmol/L
+4,500,mg/dL

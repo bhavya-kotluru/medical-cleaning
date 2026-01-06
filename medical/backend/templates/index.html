@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Medical Lab Data Cleaner</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<h1>Medical Lab Data Cleaning System</h1>
+
+<input type="file" id="fileInput">
+<button onclick="uploadFile()">Upload & Clean</button>
+
+<table id="resultTable"></table>
+
+<script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>
